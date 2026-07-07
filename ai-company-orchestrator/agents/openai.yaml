@@ -1,4 +1,4 @@
 interface:
   display_name: "AI 公司调度器"
-  short_description: "公司式多智能体调度：董事会请示、HR 招人、经理派工、秘书落盘"
-  default_prompt: "Use $ai-company-orchestrator 按董事会请示、HR 招人、执行经理派工和秘书落盘记录来处理这个目标。"
+  short_description: "公司式智能体调度：秘书目录、架构定级、逻辑检查、代码隔离"
+  default_prompt: "Use $ai-company-orchestrator 按董事会请示、秘书记录目录、架构定级、HR 招人、执行经理派工和代码隔离规则处理这个目标。"

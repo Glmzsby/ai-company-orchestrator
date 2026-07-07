@@ -50,7 +50,7 @@ def main() -> None:
 
 - 01-board.md：董事会讨论
 - 02-chairman-decisions.md：董事长裁决
-- 03-execution.md：执行经理调度与验收
+        - 03-execution.md：HRD 调度与验收
 - 04-talent-pool.md：HR 人才库
 - 05-artifacts.md：产物与证据
 - 06-final-output.md：最终产出
@@ -61,7 +61,7 @@ def main() -> None:
 - 董事会建议：
 - 董事长裁决：
 - 架构师级别判断：
-- 执行经理派工：
+        - HRD 派工：
 - HR 人事动作：
 - HR 永久写入：
 - 猎头候选：
@@ -99,7 +99,7 @@ def main() -> None:
     write(
         record_dir / "03-execution.md",
         """
-# 执行经理调度与验收
+# HRD 调度与验收
 
 ## 架构级别判断
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "AI 公司调度器"
-  short_description: "@HR/@HRD 直达、猎头找人、HR 永久入职、公司式调度"
-  default_prompt: "Use $ai-company-orchestrator 处理这个目标；小事可用 @HR 或 @HRD 直达，需要时由猎头找人并让 HR 写入永久员工库。"
+  short_description: "HRD 强制派活、员工切换、发言溯源"
+  default_prompt: "Use $ai-company-orchestrator 处理这个目标；默认由 HRD 先分流派活，员工必须按独立提示词和身份标签交付。"

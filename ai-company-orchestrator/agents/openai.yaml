@@ -1,4 +1,4 @@
 interface:
   display_name: "AI 公司调度器"
-  short_description: "HRD 强制派活、员工切换、发言溯源"
-  default_prompt: "Use $ai-company-orchestrator 处理这个目标；默认由 HRD 先分流派活，员工必须按独立提示词和身份标签交付。"
+  short_description: "HRD 禁执行、员工执行门、发言溯源"
+  default_prompt: "Use $ai-company-orchestrator 处理这个目标；HRD 只能调度和验收，业务动作必须由员工执行门承接。"

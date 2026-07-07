@@ -8,8 +8,9 @@
 | --- | --- | --- |
 | 董事长 | `resident-prompts/chairman.md` | 识别用户权力、处理董事会裁决时 |
 | 董事会 | `resident-prompts/board.md` | 执行前讨论、重大转向、高风险事项 |
-| 执行经理 | `resident-prompts/execution-manager.md` | 进入任务拆解、派工、验收、返工时 |
-| HR | `resident-prompts/hr.md` | 增减员工、写临时员工提示词、维护人才库时 |
+| 执行经理 / HRD | `resident-prompts/execution-manager.md` | 进入任务拆解、派工、验收、返工，或董事长点名 `@HRD` 时 |
+| HR | `resident-prompts/hr.md` | 增减员工、写临时员工提示词、维护人才库、永久写入员工时 |
+| 猎头 | `resident-prompts/headhunter.md` | 董事长、HR 或 HRD 要求寻找外部候选员工时 |
 | 秘书 | `resident-prompts/secretary.md` | 建档、追加记录、最终归档时 |
 | 外部资源官 | `resident-prompts/external-resource-officer.md` | 判断是否调用现成工具、库、模板、资料时 |
 | 结果呈交官 | `resident-prompts/result-presenter.md` | 汇总通过验收的产物并最终呈交时 |
@@ -21,3 +22,4 @@
 3. HR 招聘的动态员工不写入常驻提示词目录，而是写入当次任务的人才库记录。
 4. 执行经理调用员工时，必须引用人才库编号和该员工提示词摘要。
 5. 秘书必须记录每次常驻角色发言、HR 人事动作和执行经理调用。
+6. 董事长点名 `@HR` 或 `@HRD` 时，先读取 `direct-command-protocol.md`，小任务不启动完整公司。

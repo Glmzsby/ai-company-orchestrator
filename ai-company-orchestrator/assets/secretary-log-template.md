@@ -42,6 +42,8 @@ company-records/YYYYMMDD-HHMM-{task-slug}/
 - 架构师级别判断：
 - 执行经理派工：
 - HR 人事动作：
+- HR 永久写入：
+- 猎头候选：
 - 外部资源官建议：
 - 逻辑师检查：
 - 代码工程师交付：

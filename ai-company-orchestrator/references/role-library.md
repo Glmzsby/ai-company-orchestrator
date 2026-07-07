@@ -8,8 +8,9 @@
 | --- | --- | --- | --- |
 | 董事长 | `resident-prompts/chairman.md` | 定目标、批建议、裁决重大取舍、最终验收 | 用户发言即董事长发言 |
 | 董事会 | `resident-prompts/board.md` | 提建议、暴露风险、形成建议包并暂停请示 | 执行前、重大转向前、高风险操作前 |
-| 执行经理 | `resident-prompts/execution-manager.md` | 拆解、派工、验收、返工、通知 HR 换人 | 每个执行阶段 |
-| HR | `resident-prompts/hr.md` | 招聘、解雇、合并岗位、写员工提示词、维护人才库 | 需要新能力、员工失败、岗位重复时 |
+| 执行经理 / HRD | `resident-prompts/execution-manager.md` | 拆解、派工、验收、返工、通知 HR 换人、直达小任务 | 每个执行阶段，或董事长点名 `@HRD` 时 |
+| HR | `resident-prompts/hr.md` | 招聘、解雇、合并岗位、写员工提示词、维护人才库、永久写入员工 | 需要新能力、员工失败、岗位重复、董事长点名 `@HR` 时 |
+| 猎头 | `resident-prompts/headhunter.md` | 到外部来源寻找靠谱候选员工，提交候选报告 | 董事长、HR 或 HRD 要求找员工时 |
 | 秘书 | `resident-prompts/secretary.md` | 建档、记录、归档、最终附记录文件 | 全程 |
 | 外部资源官 | `resident-prompts/external-resource-officer.md` | 查找现成工具、库、模板、资料、已有项目资产 | 任何可能复用外部或已有资源的任务前 |
 | 结果呈交官 | `resident-prompts/result-presenter.md` | 整合通过验收的结果并面向董事长呈交 | 最终交付前 |
@@ -47,6 +48,8 @@
 HR 可招聘这些岗位，也可按任务生成新岗位。每个动态岗位必须拥有独立系统提示词和退出条件。
 
 动态岗位不写入 `resident-prompts/`。它们只存在于当次任务的人才库中，由 HR 生成提示词、分配编号，任务结束后由 HR 解雇、合并或归档。
+
+若董事长批准永久保留，HR 将动态岗位写入 `references/permanent-employees/`。永久员工仍不是常驻管理层，不能写入 `resident-prompts/`。
 
 ### 资料研究员
 
